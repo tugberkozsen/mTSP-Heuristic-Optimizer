@@ -1,6 +1,6 @@
 # mTSP Heuristic Optimizer
 
-A solver for the Multiple Traveling Salesman Problem on Turkey's 81 provinces, written in Java for an OOP course.
+A solver for the Multiple Traveling Salesman Problem on Turkey's 81 provinces, written in Java for the Object-Oriented Programming course (BIL553) in my MSc.
 
 The problem: given `d` depots and `s` salesmen per depot, pick the depot cities and split all 81 cities into routes so that every city is visited once and the total distance is as small as possible. Distances are road distances between provinces (`TurkishNetwork.java`).
 
@@ -17,7 +17,7 @@ The problem: given `d` depots and `s` salesmen per depot, pick the depot cities 
 
 Each move is its own class behind a `MoveStrategy` interface (Strategy pattern), so adding a new move doesn't touch the optimizer. Moves work on a deep copy of the solution, so a bad move can just be discarded without touching the current best. The class diagram is in `Pattern_and_UML.pdf`.
 
-On a typical run the total cost goes from around 51,000 km to around 14,000 km.
+With 4 depots and 2 salesmen per depot, the total distance goes from around 51,000 km for the starting solution to 15,084 km after optimization (the result in `solution.json`), about 70% shorter.
 
 ## Running
 
