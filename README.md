@@ -1,6 +1,6 @@
 # mTSP Heuristic Optimizer
 
-A solver for the Multiple Traveling Salesman Problem on Turkey's 81 provinces, written in Java for the Object-Oriented Programming course (BIL553) in my MSc.
+A solver for the Multiple Traveling Salesman Problem on Turkey's 81 provinces, written in Java.
 
 The problem: given `d` depots and `s` salesmen per depot, pick the depot cities and split all 81 cities into routes so that every city is visited once and the total distance is as small as possible. Distances are road distances between provinces (`TurkishNetwork.java`).
 
