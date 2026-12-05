@@ -32,6 +32,8 @@
     </dependencies>
 
     <build>
+        <!-- sources are in the project root, not src/main/java -->
+        <sourceDirectory>${project.basedir}</sourceDirectory>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
